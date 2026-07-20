@@ -1,0 +1,26 @@
+{
+  "files": [],
+  "references": [{ "path": "./tsconfig.app.json" }, { "path": "./tsconfig.node.json" }],
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "noImplicitAny": false,
+    "noUnusedParameters": false,
+    "allowJs": true,
+    "noUnusedLocals": false,
+    "strictNullChecks": false
+  },
+  "exclude": [
+    "node_modules",
+    "src/components/ui/calendar.tsx",
+    "src/components/ui/chart.tsx",
+    "src/components/ui/sidebar.tsx",
+    "src/components/ui/toggle.tsx",
+    "src/components/ui/toggle-group.tsx",
+    "src/components/ui/resizabe.tsx",
+    "src/test"
+  ]
+}
